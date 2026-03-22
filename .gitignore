@@ -1,0 +1,8 @@
+.cursor/
+.DS_Store
+*.log
+.playwright-mcp/
+
+# Vite app
+website/node_modules/
+website/dist/

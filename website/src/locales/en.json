@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "title": "Fresh Aura Cleaning Services Inc. | Commercial & Residential Cleaning",
+    "description": "Fresh Aura Cleaning Services Inc.: professional commercial and residential cleaning in Vancouver Mainland & Fraser Valley. Purify your space, elevate your Aura!"
+  },
+  "company": {
+    "short": "Fresh Aura",
+    "full": "Fresh Aura Cleaning Services Inc.",
+    "tagline": "Purify your space, elevate your Aura!"
+  },
+  "nav": {
+    "services": "Services",
+    "about": "About",
+    "areas": "Areas",
+    "contact": "Contact"
+  },
+  "header": {
+    "getQuote": "Get a Quote",
+    "getFreeQuote": "Get a Free Quote",
+    "call": "Call"
+  },
+  "hero": {
+    "titleLine1": "Professional Cleaning",
+    "titleLine2": "You Can Count On",
+    "intro": "Commercial & residential cleaning services across Vancouver Mainland & Fraser Valley.",
+    "badges": {
+      "insured": "Insured & Bonded",
+      "estimates": "Free Estimates",
+      "eco": "Eco-Friendly Options"
+    },
+    "requestQuote": "Request a Free Quote",
+    "highlights": {
+      "commercial": {
+        "title": "Commercial Cleaning",
+        "description": "Offices, retail, medical & strata"
+      },
+      "residential": {
+        "title": "Residential Cleaning",
+        "description": "Houses, condos & apartments"
+      },
+      "specialized": {
+        "title": "Specialized Services",
+        "description": "Deep cleaning, carpet care & more"
+      }
+    },
+    "slides": {
+      "slide1": "Professional cleaning team and service in Greater Vancouver",
+      "slide2": "Bright commercial interior after professional cleaning",
+      "slide3": "Sunlit residential living space, clean and inviting"
+    },
+    "carousel": {
+      "regionLabel": "Featured photography",
+      "prev": "Previous slide",
+      "next": "Next slide",
+      "goTo": "Go to slide {{n}}"
+    }
+  },
+  "services": {
+    "sectionTitle": "Cleaning solutions for every space",
+    "sectionSubtitle": "From bustling offices to cozy homes, we've got the expertise and equipment to make every space shine.",
+    "tabs": {
+      "commercial": "Commercial",
+      "residential": "Residential",
+      "specialized": "Specialized"
+    },
+    "bannerAlt": {
+      "commercial": "Commercial office and workplace cleaning",
+      "residential": "Residential home cleaning services",
+      "specialized": "Specialized deep cleaning and floor care"
+    },
+    "blurbs": {
+      "commercial": "A clean workplace improves employee morale, protects your brand image, and promotes health and safety. We provide reliable commercial cleaning programs across Vancouver Mainland and Fraser Valley.",
+      "residential": "We provide dependable home cleaning services designed to give you more time and peace of mind. We treat every home with respect, care, and attention to detail.",
+      "specialized": "Add-on services for when you need that extra level of care. Available as standalone services or combined with your regular cleaning plan."
+    },
+    "cta": {
+      "line": "Need a custom cleaning plan? We'll tailor one to your exact needs.",
+      "button": "Request a Custom Quote"
+    },
+    "commercial": {
+      "officeCleaning": { "title": "Office Cleaning", "description": "Daily, weekly, or custom schedules" },
+      "receptionCommon": { "title": "Reception & Common Areas", "description": "Welcoming spaces for visitors and staff" },
+      "washroom": { "title": "Washroom Sanitization", "description": "Deep sanitization & restocking" },
+      "breakroomKitchen": { "title": "Breakroom & Kitchen", "description": "Clean and hygienic shared spaces" },
+      "floorCare": { "title": "Floor Care", "description": "Vacuuming, mopping, and polishing" },
+      "carpetSpot": { "title": "Carpet Spot Cleaning", "description": "Targeted stain removal and maintenance" },
+      "interiorGlass": { "title": "Interior Glass Cleaning", "description": "Streak-free windows and partitions" },
+      "garbageRecycling": { "title": "Garbage & Recycling", "description": "Efficient waste removal" },
+      "postConstruction": { "title": "Post-Construction Cleaning", "description": "Move-in ready after renovations" },
+      "strataCommon": { "title": "Strata & Common Areas", "description": "Building-wide maintenance programs" }
+    },
+    "residential": {
+      "regularHome": { "title": "Regular Home Cleaning", "description": "Weekly, bi-weekly, or monthly" },
+      "deepCleaning": { "title": "Deep Cleaning", "description": "Thorough top-to-bottom refresh" },
+      "moveInOut": { "title": "Move-In / Move-Out", "description": "Get your deposit back or start fresh" },
+      "condoApartment": { "title": "Condo & Apartment", "description": "Tailored to smaller living spaces" },
+      "postRenovation": { "title": "Post-Renovation", "description": "Clear the dust after construction" },
+      "kitchenBathroom": { "title": "Kitchen & Bathroom", "description": "Sanitization of high-use areas" },
+      "dusting": { "title": "Dusting & Surface Care", "description": "Detailed attention to every surface" },
+      "vacuumMopping": { "title": "Vacuuming & Mopping", "description": "Pristine floors throughout" }
+    },
+    "specialized": {
+      "carpetShampoo": { "title": "Carpet Shampooing", "description": "Deep extraction for fresh carpets" },
+      "upholstery": { "title": "Upholstery Cleaning", "description": "Revive your furniture" },
+      "disinfection": { "title": "High-Touch Disinfection", "description": "Targeted pathogen elimination" },
+      "interiorWindows": { "title": "Interior Window Cleaning", "description": "Crystal-clear views" },
+      "floorWaxing": { "title": "Floor Waxing & Polishing", "description": "Restore shine and protect surfaces" },
+      "seasonalDeep": { "title": "Seasonal Deep Cleaning", "description": "Spring, fall, or holiday prep" }
+    }
+  },
+  "testimonials": {
+    "title": "What clients say",
+    "items": {
+      "1": { "quote": "We've had them coming in for I think six months now. They actually show up when they say they will, and if we need something different one week they just roll with it.", "author": "Marcus T.", "role": "Small office, Burnaby" },
+      "2": { "quote": "I booked off a quote form and didn't expect much, but they were here on time and when I got home the place just felt clean, not that heavy chemical smell, more like someone actually opened the windows.", "author": "Priya S.", "role": "Condo, New Westminster" },
+      "3": { "quote": "We run a small retail store so I don't have time for flaky vendors. There was one thing we weren't happy with the first month; they came back same day and fixed it without charging us again. That mattered.", "author": "Elena R.", "role": "Retail owner, Langley" },
+      "4": { "quote": "Our strata board is picky about who gets keys. Paperwork was straightforward and the common areas have looked steady since we switched. No more 'good week / bad week' thing.", "author": "David L.", "role": "Strata council, Coquitlam" },
+      "5": { "quote": "Did the move-out clean because my landlord was going to nitpick the deposit. Got the full amount back. I'm not saying it was only because of the clean, but it definitely didn't hurt.", "author": "Chris P.", "role": "Rental, Surrey" }
+    }
+  },
+  "about": {
+    "title": "Why businesses & homeowners trust Fresh Aura",
+    "introBefore": "Proudly serving Vancouver Mainland and Fraser Valley, we deliver reliable commercial and residential cleaning built on one principle:",
+    "principle": "consistent quality without compromise",
+    "diff": {
+      "team": { "title": "Professional & Reliable Team", "description": "Our staff are trained, insured, and committed to maintaining high standards of service." },
+      "customPlans": { "title": "Customized Cleaning Plans", "description": "No one-size-fits-all packages. We tailor our services based on your space, usage, and expectations." },
+      "quality": { "title": "Quality Control & Inspections", "description": "We believe consistency builds trust. Regular inspections ensure the job is done right." },
+      "scheduling": { "title": "Flexible Scheduling", "description": "Daytime, after-hours, weekends: we work around your schedule." },
+      "eco": { "title": "Eco-Friendly Options", "description": "We offer environmentally responsible cleaning solutions upon request." }
+    }
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "steps": {
+      "1": { "title": "Request a Quote", "description": "Tell us about your space and schedule." },
+      "2": { "title": "Get a Custom Plan", "description": "We tailor a cleaning plan to your needs." },
+      "3": { "title": "Enjoy a Clean Space", "description": "Sit back while we handle the rest." }
+    },
+    "cta": "Get Started"
+  },
+  "areas": {
+    "title": "Proudly serving your community",
+    "subtitle": "We serve businesses and homes throughout Vancouver Mainland and the Fraser Valley.",
+    "imageAlt": "Vancouver Mainland and Fraser Valley region",
+    "noArea": "Don't see your area? We may still be able to help.",
+    "requestQuote": "Request a Free Quote",
+    "orCall": "Or call us at {{phone}}",
+    "cities": {
+      "vancouver": "Vancouver",
+      "burnaby": "Burnaby",
+      "surrey": "Surrey",
+      "langley": "Langley",
+      "coquitlam": "Coquitlam",
+      "richmond": "Richmond",
+      "delta": "Delta",
+      "abbotsford": "Abbotsford",
+      "mission": "Mission",
+      "fraserValley": "Fraser Valley"
+    }
+  },
+  "quote": {
+    "title": "Get a free quote today",
+    "subtitle": "Looking for a reliable cleaning company in Vancouver Mainland or the Fraser Valley? Fill out the form below and we'll get back to you within 24 hours.",
+    "sidebar": {
+      "contactTitle": "Contact Information",
+      "phone": "Phone",
+      "email": "Email",
+      "serviceArea": "Service Area",
+      "serviceAreaValue": "Vancouver & Fraser Valley",
+      "responseTime": "Response Time",
+      "responseValue": "Within 24 hours",
+      "whyTitle": "Why choose us?",
+      "bullets": {
+        "1": "Trained & insured professionals",
+        "2": "Customized cleaning plans",
+        "3": "Regular quality inspections",
+        "4": "Flexible scheduling available",
+        "5": "Eco-friendly options"
+      }
+    },
+    "sections": {
+      "contact": "Contact Information",
+      "details": "Service Details"
+    },
+    "labels": {
+      "fullName": "Full Name",
+      "companyName": "Company Name",
+      "phone": "Phone",
+      "email": "Email",
+      "serviceAddress": "Service Address",
+      "city": "City",
+      "postalCode": "Postal Code",
+      "serviceType": "Type of Service",
+      "propertyType": "Property Type",
+      "approxSize": "Approx. Size (sq ft)",
+      "frequency": "Frequency",
+      "preferredStartDate": "Preferred Start Date",
+      "preferredTimeWindow": "Preferred Time Window",
+      "message": "Message / Special Instructions"
+    },
+    "placeholders": {
+      "fullName": "Your full name",
+      "optional": "Optional",
+      "phone": "(___) ___-____",
+      "email": "you@example.com",
+      "serviceAddress": "Street address",
+      "city": "City",
+      "postalCode": "V6B 1A1",
+      "approxSize": "e.g. 1500",
+      "timeWindow": "e.g. Mornings, After 5pm",
+      "message": "Tell us about your space and any special requirements..."
+    },
+    "selectPlaceholder": "Select...",
+    "pickDate": "Pick a date",
+    "serviceTypeOptions": {
+      "commercial": "Commercial Cleaning",
+      "residential": "Residential Cleaning",
+      "specialized": "Specialized / Add-On"
+    },
+    "propertyTypeOptions": {
+      "office": "Office",
+      "retail": "Retail / Storefront",
+      "medical": "Medical / Clinic",
+      "house": "House",
+      "condo": "Condo / Apartment",
+      "strata": "Strata / Common Area",
+      "other": "Other"
+    },
+    "frequencyOptions": {
+      "one-time": "One-Time",
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "bi-weekly": "Bi-Weekly",
+      "monthly": "Monthly"
+    },
+    "consent": "I agree to be contacted regarding my inquiry and to receive a quote.",
+    "submit": "Send Request",
+    "sending": "Sending...",
+    "success": {
+      "title": "Thank you!",
+      "body": "We've received your request and will get back to you within 24 hours with a customized quote.",
+      "another": "Submit another request"
+    },
+    "errorGeneric": "Something went wrong. Please try again."
+  },
+  "errors": {
+    "nameMin": "Name is required",
+    "phoneRequired": "Phone is required",
+    "phoneDigits": "Enter a valid 10-digit phone number",
+    "email": "Valid email required",
+    "serviceType": "Please select a type of service",
+    "consent": "You must agree to be contacted"
+  },
+  "footer": {
+    "blurb": "Professional commercial and residential cleaning services across Vancouver Mainland & Fraser Valley.",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contact Us",
+    "address": "Vancouver Mainland & Fraser Valley, BC",
+    "rights": "All rights reserved.",
+    "copyright": "© {{year}} {{company}} {{rights}}"
+  },
+  "lang": {
+    "en": "EN",
+    "fr": "FR",
+    "pa": "ਪੰਜਾਬੀ"
+  }
+}

@@ -1,0 +1,19 @@
+// tailwind.config.js
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        'color-1': '#8dd2fc',
+        'color-2': '#ade2fc',
+        'color-3': '#678cc6',
+        'color-4': '#fefefd',
+        'color-5': '#f1f8f9',
+        'color-6': '#53bafe',
+        'color-7': '#d3edfa',
+        'color-8': '#3aa7fe',
+        'color-9': '#78c3fa',
+        'color-10': '#3099f9'
+}
+    }
+  }
+}

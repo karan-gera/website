@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "title": "Fresh Aura Cleaning Services Inc. | Nettoyage commercial et résidentiel",
+    "description": "Fresh Aura Cleaning Services Inc. : nettoyage commercial et résidentiel professionnel sur le Mainland de Vancouver et dans la vallée du Fraser. Purifiez votre espace, élevez votre Aura!"
+  },
+  "company": {
+    "short": "Fresh Aura",
+    "full": "Fresh Aura Cleaning Services Inc.",
+    "tagline": "Purifiez votre espace, élevez votre Aura!"
+  },
+  "nav": {
+    "services": "Services",
+    "about": "À propos",
+    "areas": "Secteurs",
+    "contact": "Contact"
+  },
+  "header": {
+    "getQuote": "Obtenir une soumission",
+    "getFreeQuote": "Soumission gratuite",
+    "call": "Appeler"
+  },
+  "hero": {
+    "titleLine1": "Nettoyage professionnel",
+    "titleLine2": "sur lequel vous pouvez compter",
+    "intro": "Services de nettoyage commercial et résidentiel sur le Mainland de Vancouver et dans la vallée du Fraser.",
+    "badges": {
+      "insured": "Assurés et cautionnés",
+      "estimates": "Estimations gratuites",
+      "eco": "Options écologiques"
+    },
+    "requestQuote": "Demander une soumission gratuite",
+    "highlights": {
+      "commercial": {
+        "title": "Nettoyage commercial",
+        "description": "Bureaux, commerces, cliniques et copropriétés"
+      },
+      "residential": {
+        "title": "Nettoyage résidentiel",
+        "description": "Maisons, condos et appartements"
+      },
+      "specialized": {
+        "title": "Services spécialisés",
+        "description": "Grand ménage, tapis et plus"
+      }
+    },
+    "slides": {
+      "slide1": "Équipe de nettoyage professionnelle dans le Grand Vancouver",
+      "slide2": "Intérieur commercial lumineux après nettoyage professionnel",
+      "slide3": "Espace résidentiel ensoleillé, propre et accueillant"
+    },
+    "carousel": {
+      "regionLabel": "Photos vedettes",
+      "prev": "Diapositive précédente",
+      "next": "Diapositive suivante",
+      "goTo": "Aller à la diapositive {{n}}"
+    }
+  },
+  "services": {
+    "sectionTitle": "Des solutions de nettoyage pour chaque espace",
+    "sectionSubtitle": "Des bureaux animés aux maisons chaleureuses, nous avons l’expertise et l’équipement pour faire briller chaque endroit.",
+    "tabs": {
+      "commercial": "Commercial",
+      "residential": "Résidentiel",
+      "specialized": "Spécialisé"
+    },
+    "bannerAlt": {
+      "commercial": "Bureaux et milieu de travail commercial",
+      "residential": "Services de ménage résidentiel",
+      "specialized": "Grand ménage et entretien de planchers spécialisé"
+    },
+    "blurbs": {
+      "commercial": "Un milieu de travail propre améliore le moral, protège votre image de marque et favorise la santé et la sécurité. Nous offrons des programmes de nettoyage commercial fiables sur le Mainland de Vancouver et dans la vallée du Fraser.",
+      "residential": "Nous offrons un ménage résidentiel fiable pour vous donner plus de temps et de tranquillité d’esprit. Nous traitons chaque maison avec respect, soin et attention aux détails.",
+      "specialized": "Services complémentaires quand vous voulez ce niveau de soin en plus. Disponibles seuls ou avec votre plan de ménage régulier."
+    },
+    "cta": {
+      "line": "Besoin d’un plan sur mesure? On l’adapte à vos besoins exacts.",
+      "button": "Demander une soumission personnalisée"
+    },
+    "commercial": {
+      "officeCleaning": { "title": "Nettoyage de bureaux", "description": "Quotidien, hebdomadaire ou horaire sur mesure" },
+      "receptionCommon": { "title": "Réception et aires communes", "description": "Espaces accueillants pour visiteurs et employés" },
+      "washroom": { "title": "Sanitaires", "description": "Désinfection en profondeur et réapprovisionnement" },
+      "breakroomKitchen": { "title": "Salle à lunch et cuisine", "description": "Espaces partagés propres et hygiéniques" },
+      "floorCare": { "title": "Entretien des planchers", "description": "Aspiration, lavage et polissage" },
+      "carpetSpot": { "title": "Détachage de tapis", "description": "Traitement ciblé des taches et entretien" },
+      "interiorGlass": { "title": "Vitrerie intérieure", "description": "Sans traces sur fenêtres et cloisons" },
+      "garbageRecycling": { "title": "Ordures et recyclage", "description": "Collecte efficace des déchets" },
+      "postConstruction": { "title": "Après construction", "description": "Prêt à emménager après les rénovations" },
+      "strataCommon": { "title": "Copropriété et parties communes", "description": "Programmes d’entretien à l’échelle de l’immeuble" }
+    },
+    "residential": {
+      "regularHome": { "title": "Ménage régulier", "description": "Hebdomadaire, aux deux semaines ou mensuel" },
+      "deepCleaning": { "title": "Grand ménage", "description": "Rafraîchissement complet du haut en bas" },
+      "moveInOut": { "title": "Déménagement", "description": "Récupérez votre dépôt ou repartez sur une base propre" },
+      "condoApartment": { "title": "Condo et appartement", "description": "Adapté aux petits espaces" },
+      "postRenovation": { "title": "Après rénovation", "description": "Éliminez la poussière de chantier" },
+      "kitchenBathroom": { "title": "Cuisine et salle de bain", "description": "Désinfection des zones très utilisées" },
+      "dusting": { "title": "Dépoussiérage et surfaces", "description": "Attention aux détails sur chaque surface" },
+      "vacuumMopping": { "title": "Aspiration et lavage", "description": "Planchers impeccables partout" }
+    },
+    "specialized": {
+      "carpetShampoo": { "title": "Shampouinage de tapis", "description": "Extraction en profondeur pour des tapis frais" },
+      "upholstery": { "title": "Tissus d’ameublement", "description": "Redonnez vie à vos meubles" },
+      "disinfection": { "title": "Désinfection des surfaces touchées", "description": "Réduction ciblée des risques microbiens" },
+      "interiorWindows": { "title": "Fenêtres intérieures", "description": "Vue claire et nette" },
+      "floorWaxing": { "title": "Cirage et polissage", "description": "Redonnez l’éclat et protégez les surfaces" },
+      "seasonalDeep": { "title": "Grand ménage saisonnier", "description": "Printemps, automne ou préparation des fêtes" }
+    }
+  },
+  "testimonials": {
+    "title": "Ce que disent nos clients",
+    "items": {
+      "1": { "quote": "Ça fait je pense six mois qu’ils viennent. Ils se présentent vraiment quand ils disent qu’ils viennent, et si on a besoin d’ajuster une semaine, ils s’adaptent.", "author": "Marcus T.", "role": "Petit bureau, Burnaby" },
+      "2": { "quote": "J’avais rempli le formulaire sans grandes attentes, mais ils étaient à l’heure et en rentrant chez moi ça sentait propre, pas ce côté chimique fort—plus comme si quelqu’un avait ouvert les fenêtres.", "author": "Priya S.", "role": "Condo, New Westminster" },
+      "3": { "quote": "On a un petit commerce, j’ai pas le temps des fournisseurs pas fiables. Un truc nous a déplu le premier mois; ils sont revenus le jour même sans nous refacturer. Ça a compté.", "author": "Elena R.", "role": "Commerçante, Langley" },
+      "4": { "quote": "Notre syndicat est strict sur les clés. Les papiers étaient clairs et les parties communes sont stables depuis qu’on a changé. Fini la qualité qui zigzague.", "author": "David L.", "role": "Syndic, Coquitlam" },
+      "5": { "quote": "Grand ménage de déménagement parce que le proprio était difficile sur le dépôt. J’ai tout récupéré. Je dis pas que c’est juste grâce au ménage, mais ça a pas nui.", "author": "Chris P.", "role": "Location, Surrey" }
+    }
+  },
+  "about": {
+    "title": "Pourquoi les entreprises et les familles font confiance à Fresh Aura",
+    "introBefore": "Fiers de servir le Mainland de Vancouver et la vallée du Fraser, nous offrons un nettoyage commercial et résidentiel fiable fondé sur un principe :",
+    "principle": "une qualité constante sans compromis",
+    "diff": {
+      "team": { "title": "Équipe professionnelle et fiable", "description": "Notre personnel est formé, assuré et vise des standards de service élevés." },
+      "customPlans": { "title": "Plans de nettoyage personnalisés", "description": "Pas de forfaits rigides. On adapte selon votre espace, l’usage et vos attentes." },
+      "quality": { "title": "Contrôle qualité et inspections", "description": "La constance crée la confiance. Des inspections régulières pour un travail bien fait." },
+      "scheduling": { "title": "Horaires flexibles", "description": "Jour, soir, fin de semaine : on s’ajuste à votre horaire." },
+      "eco": { "title": "Options écologiques", "description": "Solutions de nettoyage plus responsables sur demande." }
+    }
+  },
+  "howItWorks": {
+    "title": "Comment ça marche",
+    "steps": {
+      "1": { "title": "Demandez une soumission", "description": "Parlez-nous de votre espace et de vos disponibilités." },
+      "2": { "title": "Recevez un plan sur mesure", "description": "On ajuste le plan de nettoyage à vos besoins." },
+      "3": { "title": "Profitez d’un espace propre", "description": "Détendez-vous pendant qu’on s’occupe du reste." }
+    },
+    "cta": "Commencer"
+  },
+  "areas": {
+    "title": "Au service de votre communauté",
+    "subtitle": "Nous desservons les entreprises et les résidences du Mainland de Vancouver et de la vallée du Fraser.",
+    "imageAlt": "Région du Mainland de Vancouver et de la vallée du Fraser",
+    "noArea": "Vous ne voyez pas votre secteur? On peut peut-être quand même vous aider.",
+    "requestQuote": "Demander une soumission gratuite",
+    "orCall": "Ou appelez-nous au {{phone}}",
+    "cities": {
+      "vancouver": "Vancouver",
+      "burnaby": "Burnaby",
+      "surrey": "Surrey",
+      "langley": "Langley",
+      "coquitlam": "Coquitlam",
+      "richmond": "Richmond",
+      "delta": "Delta",
+      "abbotsford": "Abbotsford",
+      "mission": "Mission",
+      "fraserValley": "Vallée du Fraser"
+    }
+  },
+  "quote": {
+    "title": "Obtenez une soumission gratuite aujourd’hui",
+    "subtitle": "Vous cherchez une entreprise de nettoyage fiable sur le Mainland de Vancouver ou dans la vallée du Fraser? Remplissez le formulaire et nous vous répondrons dans les 24 heures.",
+    "sidebar": {
+      "contactTitle": "Coordonnées",
+      "phone": "Téléphone",
+      "email": "Courriel",
+      "serviceArea": "Secteur desservi",
+      "serviceAreaValue": "Vancouver et vallée du Fraser",
+      "responseTime": "Délai de réponse",
+      "responseValue": "Dans les 24 heures",
+      "whyTitle": "Pourquoi nous choisir?",
+      "bullets": {
+        "1": "Professionnels formés et assurés",
+        "2": "Plans de nettoyage personnalisés",
+        "3": "Inspections qualité régulières",
+        "4": "Horaires flexibles",
+        "5": "Options écologiques"
+      }
+    },
+    "sections": {
+      "contact": "Coordonnées",
+      "details": "Détails du service"
+    },
+    "labels": {
+      "fullName": "Nom complet",
+      "companyName": "Entreprise",
+      "phone": "Téléphone",
+      "email": "Courriel",
+      "serviceAddress": "Adresse du service",
+      "city": "Ville",
+      "postalCode": "Code postal",
+      "serviceType": "Type de service",
+      "propertyType": "Type de propriété",
+      "approxSize": "Superficie approx. (pi²)",
+      "frequency": "Fréquence",
+      "preferredStartDate": "Date de début souhaitée",
+      "preferredTimeWindow": "Plage horaire préférée",
+      "message": "Message / instructions particulières"
+    },
+    "placeholders": {
+      "fullName": "Votre nom complet",
+      "optional": "Optionnel",
+      "phone": "(___) ___-____",
+      "email": "vous@exemple.com",
+      "serviceAddress": "Adresse civique",
+      "city": "Ville",
+      "postalCode": "V6B 1A1",
+      "approxSize": "p. ex. 1500",
+      "timeWindow": "p. ex. matins, après 17 h",
+      "message": "Parlez-nous de votre espace et de vos besoins particuliers..."
+    },
+    "selectPlaceholder": "Choisir...",
+    "pickDate": "Choisir une date",
+    "serviceTypeOptions": {
+      "commercial": "Nettoyage commercial",
+      "residential": "Nettoyage résidentiel",
+      "specialized": "Spécialisé / complémentaire"
+    },
+    "propertyTypeOptions": {
+      "office": "Bureau",
+      "retail": "Commerce / vitrine",
+      "medical": "Médical / clinique",
+      "house": "Maison",
+      "condo": "Condo / appartement",
+      "strata": "Copropriété / partie commune",
+      "other": "Autre"
+    },
+    "frequencyOptions": {
+      "one-time": "Une fois",
+      "daily": "Quotidien",
+      "weekly": "Hebdomadaire",
+      "bi-weekly": "Aux deux semaines",
+      "monthly": "Mensuel"
+    },
+    "consent": "J’accepte d’être contacté concernant ma demande et de recevoir une soumission.",
+    "submit": "Envoyer la demande",
+    "sending": "Envoi en cours...",
+    "success": {
+      "title": "Merci!",
+      "body": "Nous avons bien reçu votre demande et nous vous répondrons dans les 24 heures avec une soumission personnalisée.",
+      "another": "Soumettre une autre demande"
+    },
+    "errorGeneric": "Une erreur s’est produite. Veuillez réessayer."
+  },
+  "errors": {
+    "nameMin": "Le nom est requis",
+    "phoneRequired": "Le téléphone est requis",
+    "phoneDigits": "Entrez un numéro à 10 chiffres valide",
+    "email": "Courriel valide requis",
+    "serviceType": "Veuillez choisir un type de service",
+    "consent": "Vous devez accepter d’être contacté"
+  },
+  "footer": {
+    "blurb": "Services de nettoyage commercial et résidentiel professionnels sur le Mainland de Vancouver et dans la vallée du Fraser.",
+    "quickLinks": "Liens rapides",
+    "contactUs": "Nous joindre",
+    "address": "Mainland de Vancouver et vallée du Fraser, C.-B.",
+    "rights": "Tous droits réservés.",
+    "copyright": "© {{year}} {{company}} {{rights}}"
+  },
+  "lang": {
+    "en": "EN",
+    "fr": "FR",
+    "pa": "ਪੰਜਾਬੀ"
+  }
+}
