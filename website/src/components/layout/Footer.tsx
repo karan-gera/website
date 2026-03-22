@@ -7,6 +7,7 @@ import {
   EMAIL_INFO,
   NAV_LINKS,
 } from "@/lib/constants"
+import { publicAsset } from "@/lib/publicAsset"
 
 export function Footer() {
   const { t } = useTranslation()
@@ -20,7 +21,7 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <img
-                src="/logo.jpg"
+                src={publicAsset("logo.jpg")}
                 alt={t("company.short")}
                 className="h-12 w-12 rounded-full"
               />

@@ -6,16 +6,18 @@ export const SERVICE_TAB_KEYS = [
 
 export type ServiceTabBannerKey = (typeof SERVICE_TAB_KEYS)[number]
 
+import { publicAsset } from "@/lib/publicAsset"
+
 export const SERVICE_TAB_BANNERS: Record<ServiceTabBannerKey, { src: string }> =
   {
     commercial: {
-      src: "/images/services-commercial.webp",
+      src: publicAsset("images/services-commercial.webp"),
     },
     residential: {
-      src: "/images/services-residential.webp",
+      src: publicAsset("images/services-residential.webp"),
     },
     specialized: {
-      src: "/images/services-specialized.webp",
+      src: publicAsset("images/services-specialized.webp"),
     },
   }
 

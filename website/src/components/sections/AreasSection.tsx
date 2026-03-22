@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next"
 import { buttonVariants } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
 import { SERVICE_AREA_IDS } from "@/data/areas"
+import { publicAsset } from "@/lib/publicAsset"
 import { PHONE, PHONE_HREF } from "@/lib/constants"
 import { useFadeInOnScroll } from "@/hooks/useFadeInOnScroll"
 
@@ -25,7 +26,7 @@ export function AreasSection() {
 
         <div className="mx-auto mb-10 max-w-5xl overflow-hidden rounded-2xl border border-brand-100 shadow-sm">
           <img
-            src="/images/areas-regional.webp"
+            src={publicAsset("images/areas-regional.webp")}
             alt={t("areas.imageAlt")}
             className="h-auto w-full object-cover"
           />

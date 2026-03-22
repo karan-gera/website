@@ -10,6 +10,7 @@ import {
 } from "@/components/ui/sheet"
 import { useScrollSpy } from "@/hooks/useScrollSpy"
 import { NAV_LINKS, PHONE, PHONE_HREF } from "@/lib/constants"
+import { publicAsset } from "@/lib/publicAsset"
 import { cn } from "@/lib/utils"
 import { LanguageToggle } from "@/components/layout/LanguageToggle"
 
@@ -43,7 +44,7 @@ export function Header() {
           {/* Logo */}
           <a href="#top" className="flex items-center gap-3 group">
             <img
-              src="/logo.jpg"
+              src={publicAsset("logo.jpg")}
               alt={t("company.short")}
               className="h-10 w-10 rounded-full md:h-12 md:w-12 transition-transform group-hover:scale-105"
             />

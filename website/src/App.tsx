@@ -11,13 +11,14 @@ import { HowItWorksSection } from "@/components/sections/HowItWorksSection"
 import { QuoteSection } from "@/components/sections/QuoteSection"
 import { HERO_SLIDE_SRCS } from "@/data/heroImages"
 import { SERVICE_TAB_BANNER_SRCS } from "@/data/serviceTabBanners"
+import { publicAsset } from "@/lib/publicAsset"
 
 function App() {
   useEffect(() => {
     const urls = [
       ...HERO_SLIDE_SRCS,
       ...SERVICE_TAB_BANNER_SRCS,
-      "/images/areas-regional.webp",
+      publicAsset("images/areas-regional.webp"),
     ]
     urls.forEach((src) => {
       const img = new Image()

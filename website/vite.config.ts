@@ -14,6 +14,22 @@ function appBase(): string {
  * Production CSP: tighten XSS impact; extend `connect-src` when you add a Worker/API URL.
  * EmailJS uses https://api.emailjs.com. Same-origin Netlify/Cloudflare proxies are covered by 'self'.
  */
+/** Rewrite root-absolute public asset URLs in index.html so favicon / OG work with `base` (e.g. GitHub Pages). */
+function htmlBasePublicAssetsPlugin() {
+  let base = "/"
+  return {
+    name: "html-base-public-assets",
+    configResolved(config: { base: string }) {
+      base = config.base.endsWith("/") ? config.base : `${config.base}/`
+    },
+    transformIndexHtml(html: string) {
+      return html
+        .replace(/href="\/(logo\.jpg)"/g, `href="${base}$1"`)
+        .replace(/content="\/(og-cover\.jpg)"/g, `content="${base}$1"`)
+    },
+  }
+}
+
 function productionCspPlugin() {
   return {
     name: "inject-production-csp",
@@ -43,6 +59,7 @@ export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
     tailwindcss(),
+    htmlBasePublicAssetsPlugin(),
     ...(mode === "production" ? [productionCspPlugin()] : []),
   ],
   resolve: {
